@@ -1,0 +1,15 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de configuracion privada
+.env
+
+# Configuracion local de VS Code
+.vscode/
