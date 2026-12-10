@@ -22,6 +22,21 @@ jobs:
 
       - name: Verificar codigo
         run: python -m py_compile main.py
+        
+      - name: Instalar herramientas de prueba
+        run: pip install pytest ruff
+
+      - name: Analizar codigo
+        run: ruff check .
+
+      - name: Ejecutar pruebas
+        run: |
+          if [ -d tests ]; then
+            pytest -v
+          else
+            echo "No hay pruebas configuradas"
+          fi
+
 
       - name: Ejecutar programa
         run: python main.py
