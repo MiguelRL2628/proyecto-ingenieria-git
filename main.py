@@ -14,3 +14,18 @@ registrar_incidencia("Falla en el servidor")
 registrar_incidencia("Problema de conexión")
 
 mostrar_incidencias()
+
+def buscar_incidencia(palabra):
+    print("\n--- BUSCAR INCIDENCIA ---")
+
+    encontrado = False
+
+    for incidencia in incidencias:
+        if palabra.lower() in incidencia.lower():
+            print(incidencia)
+            encontrado = True
+
+    if not encontrado:
+        print("No se encontró ninguna incidencia")
+        
+        buscar_incidencia("servidor")
